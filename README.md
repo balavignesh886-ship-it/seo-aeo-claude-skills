@@ -1,10 +1,20 @@
 # SEO, AEO and GEO skills for Claude
 
-Six practical Claude skills for SEO, answer-engine and AI-search work, each with a working helper script or test prompts, plus worked before-and-after examples on a fictional store.
+Six practical Claude skills for SEO, answer-engine (AEO) and AI-search (GEO) work. Each one has a working helper script or written test prompts, and the repo includes worked before-and-after examples on a fictional store.
 
-Built by **Balavignesh R**, an SEO analyst in Vellore, Tamil Nadu, India. LinkedIn: [balavignesh-r-656035242](https://www.linkedin.com/in/balavignesh-r-656035242/)
+[LinkedIn](https://www.linkedin.com/in/balavignesh-r-656035242/) · [Ahrefs AEO certificate](https://ahrefs.com/academy/certificate/2b30f83476764c27be0371d754030654) · [GitHub profile](https://github.com/balavignesh886-ship-it)
 
-**How these were made (honest version):** I design and direct these skills, choose what they must do and what they must refuse to do, and fact-check them. The drafting is done with Claude. They are not a product and not independently audited. Everything below says what is and is not proven.
+## Who built this
+
+**Balavignesh R** (Bala), SEO Analyst at Luname Marketing Solutions since December 2024, based in Vellore, Tamil Nadu, India. I run SEO and content for e-commerce and B2B client sites, and I hold the Ahrefs Academy *Certified Specialist in Ahrefs' Answer Engine Optimization* certification (earned 13 Dec 2026, valid to 13 Dec 2027). I'm open to remote SEO, AEO/GEO and content-writing work: [LinkedIn](https://www.linkedin.com/in/balavignesh-r-656035242/).
+
+**How these were made (honest version):** these six skills come from a larger Claude skill system (85 skills with 54 Python helper scripts) that I built with Claude from SEO and AEO course material. I design and direct the skills, choose what they must do and what they must refuse to do, and fact-check them. Claude does the drafting. They are not a product and not independently audited. Everything below says what is and is not proven.
+
+## Quick start
+
+1. Pick the skill that matches your job from the table below.
+2. Zip the skill folder (or run `python package.py`), then upload it in the Claude app under **Customize > Skills**.
+3. Ask Claude for that job in plain words, for example: "Here is our link export and sitemap URLs. What should we fix about internal linking?"
 
 ## What a "skill" is
 
@@ -100,4 +110,12 @@ The scripts use only the Python standard library (Python 3.9 or newer).
 
 ## License
 
-MIT, see [LICENSE](LICENSE). Contact: via [LinkedIn](https://www.linkedin.com/in/balavignesh-r-656035242/).
+MIT, see [LICENSE](LICENSE).
+
+## About the author and contact
+
+Balavignesh R, SEO analyst and content writer, Vellore, Tamil Nadu, India.
+
+- LinkedIn: [balavignesh-r-656035242](https://www.linkedin.com/in/balavignesh-r-656035242/)
+- Certification: [Ahrefs Academy, Certified Specialist in Ahrefs' Answer Engine Optimization (AEO)](https://ahrefs.com/academy/certificate/2b30f83476764c27be0371d754030654), 13 Dec 2026, valid to 13 Dec 2027
+- Email: balavignesh886@gmail.com
