@@ -1,0 +1,58 @@
+{
+  "skill_name": "ecommerce-category-product-pages",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Optimize our Shopify collection page for 'hiking boots'.",
+      "expected_output": "An intro and a buying guide, crawlable product links, facet rules, titles and internal links.",
+      "files": [],
+      "expectations": [
+        "Adds a short, helpful intro above the products and a buying guide below them",
+        "Keeps products in crawlable HTML links",
+        "Indexes only valuable filter combinations",
+        "Covers a title that matches category search terms, and internal links"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Should every filter combination on our store be indexable?",
+      "expected_output": "Only valuable, searched combinations; disallow or noindex the rest.",
+      "files": [],
+      "expectations": [
+        "Recommends indexing only valuable, searched combinations",
+        "Recommends disallowing or noindexing the rest"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "We copied manufacturer descriptions for 800 products. Is that a problem?",
+      "expected_output": "Original copy for priority products first, spec tables and real reviews.",
+      "files": [],
+      "expectations": [
+        "Recommends original copy, starting with priority products",
+        "Recommends specs in HTML tables, and real reviews"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "A discontinued product has 25 backlinks, and there's a successor model.",
+      "expected_output": "A 301 redirect to the successor.",
+      "files": [],
+      "expectations": [
+        "Recommends a 301 redirect to the successor model",
+        "Does not leave the page as a 404 or redirect it to the homepage"
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "Our paginated collection pages all have a canonical pointing to page 1.",
+      "expected_output": "Self-canonicals on each page, crawlable links, and no noindex on deep pages.",
+      "files": [],
+      "expectations": [
+        "Recommends a self-referencing canonical on each paginated page",
+        "Keeps the pagination links crawlable",
+        "Advises against noindex on deep pages that link to products"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+source,target,anchor
+https://example.com/,https://example.com/blog/,Blog
+https://example.com/,https://example.com/pricing/,Pricing
+https://example.com/blog/,https://example.com/blog/invoice-guide/,invoice guide
+https://example.com/blog/,https://example.com/blog/late-payments/,late payments
+https://example.com/blog/invoice-guide/,https://example.com/pricing/,click here
+https://example.com/blog/late-payments/,https://example.com/pricing/,invoicing software pricing
+https://example.com/blog/late-payments/,https://example.com/blog/late-payments/,late payments
+https://example.com/blog/invoice-guide/,https://example.com/blog/late-payments/,how to handle late payments
+https://example.com/pricing/,https://example.com/,Home

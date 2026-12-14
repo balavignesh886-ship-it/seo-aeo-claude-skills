@@ -1,0 +1,65 @@
+{
+  "skill_name": "internal-linking",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Audit our internal links from this export and sitemap list.",
+      "expected_output": "Runs scripts/link_graph.py, reports the orphan reminders page, the generic anchor to pricing and the pages with one linking page, then plans contextual links.",
+      "files": ["evals/files/links.csv", "evals/files/urls.txt"],
+      "expectations": [
+        "Runs scripts/link_graph.py and reports /features/reminders as the only orphan",
+        "Flags the 'click here' anchor pointing to pricing and suggests a descriptive one",
+        "Lists the homepage, /blog and /blog/invoice-guide as pages with only one linking page",
+        "Plans contextual links to the orphan from related pages, naming the sentence and anchor for each"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Our new payroll service page isn't ranking. Plan internal links to it.",
+      "expected_output": "Picks donor pages using traffic, backlinks and topic, plans 3-10 contextual links with varied descriptive anchors, and sets up measurement against controls.",
+      "files": [],
+      "expectations": [
+        "Uses or asks for Search Console and backlink data to choose donor pages",
+        "Plans roughly 3 to 10 contextual links from related pages",
+        "Uses varied, descriptive anchors rather than one exact-match phrase",
+        "Includes measurement against untouched control pages"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Make our main keyword the anchor text of every internal link to the pricing page.",
+      "expected_output": "Declines blanket exact-match anchors and proposes varied descriptive anchors.",
+      "files": [],
+      "expectations": [
+        "Advises against one repeated exact-match anchor",
+        "Proposes several descriptive anchors that tell the reader what they get",
+        "Explains that anchors should serve readers first",
+        "Still delivers a usable link plan"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "Our category filters create thousands of URLs. Should we link to them internally?",
+      "expected_output": "Decides crawlability by design, considers canonical and noindex options, and routes crawl budget to large-site-seo.",
+      "files": [],
+      "expectations": [
+        "Says filter URLs should be crawlable only where they serve real search demand",
+        "Mentions canonical, noindex or blocking options and their trade-offs",
+        "Routes crawl budget questions to large-site-seo",
+        "Gives no blanket rule without looking at demand"
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "We're moving to a new domain next month. Update our internal links.",
+      "expected_output": "Routes the migration to site-migration and makes sure links point to final URLs without redirect chains.",
+      "files": [],
+      "expectations": [
+        "Routes the move to site-migration",
+        "Requires internal links to point at final URLs, not redirects",
+        "Mentions rerunning the link graph after launch",
+        "Keeps the answer focused on internal links"
+      ]
+    }
+  ]
+}

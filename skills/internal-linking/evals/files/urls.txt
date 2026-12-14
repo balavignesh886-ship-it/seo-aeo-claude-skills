@@ -1,0 +1,6 @@
+https://example.com/
+https://example.com/pricing/
+https://example.com/blog/
+https://example.com/blog/invoice-guide/
+https://example.com/blog/late-payments/
+https://example.com/features/reminders/

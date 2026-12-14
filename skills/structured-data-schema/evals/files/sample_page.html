@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Example Bakery | Fresh bread in Exampleville</title>
+<script type="application/ld+json">
+{"@context": "https://schema.org",
+ "@graph": [
+  {"@type": "Organization", "@id": "https://example.com/#org", "name": "Example Bakery", "url": "https://example.com/",
+   "sameAs": ["https://www.example.org/examplebakery"]},
+  {"@type": "WebSite", "@id": "https://example.com/#website", "url": "https://example.com/", "publisher": {"@id": "https://example.com/#org"}},
+  {"@type": "Bakery", "@id": "https://example.com/#store", "name": "Example Bakery Main Street", "telephone": "+1-555-0100",
+   "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.8"}}
+ ]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Product", "name": "Sourdough loaf",
+ "offers": {"@type": "Offer", "priceCurrency": "USD"}}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList",
+ "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://example.com/"}]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage",
+ "mainEntity": [{"@type": "Question", "name": "Do you deliver?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, within 5 km."}}]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Event", "name": "Bread class", "startDate": "2027-01-10T10:00",
+</script>
+</head>
+<body><h1>Example Bakery</h1></body>
+</html>

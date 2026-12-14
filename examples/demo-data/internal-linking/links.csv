@@ -1,0 +1,25 @@
+source,target,anchor
+https://demo-store.example/,https://demo-store.example/collections/,Shop
+https://demo-store.example/,https://demo-store.example/blog/,Blog
+https://demo-store.example/,https://demo-store.example/about/,About
+https://demo-store.example/,https://demo-store.example/shipping/,Shipping
+https://demo-store.example/collections/,https://demo-store.example/collections/soy-candles/,Soy candles
+https://demo-store.example/collections/,https://demo-store.example/collections/gift-sets/,Gift sets
+https://demo-store.example/collections/,https://demo-store.example/collections/wax-melts/,Wax melts
+https://demo-store.example/collections/soy-candles/,https://demo-store.example/products/lavender-soy-candle/,Lavender soy candle
+https://demo-store.example/collections/soy-candles/,https://demo-store.example/products/cedar-soy-candle/,Cedar soy candle
+https://demo-store.example/collections/wax-melts/,https://demo-store.example/products/vanilla-wax-melt/,Vanilla wax melt
+https://demo-store.example/collections/gift-sets/,https://demo-store.example/products/starter-gift-set/,Starter gift set
+https://demo-store.example/blog/,https://demo-store.example/blog/how-to-trim-a-candle-wick/,How to trim a candle wick
+https://demo-store.example/blog/,https://demo-store.example/blog/soy-vs-paraffin-candles/,Soy vs paraffin candles
+https://demo-store.example/blog/,https://demo-store.example/blog/candle-care-guide/,Candle care guide
+https://demo-store.example/blog/,https://demo-store.example/blog/best-candle-scents-for-sleep/,Best candle scents for sleep
+https://demo-store.example/blog/candle-care-guide/,https://demo-store.example/blog/how-to-trim-a-candle-wick/,click here
+https://demo-store.example/blog/soy-vs-paraffin-candles/,https://demo-store.example/collections/soy-candles/,click here
+https://demo-store.example/blog/best-candle-scents-for-sleep/,https://demo-store.example/products/lavender-soy-candle/,read more
+https://demo-store.example/blog/best-candle-scents-for-sleep/,https://demo-store.example/collections/soy-candles/,soy candles
+https://demo-store.example/products/lavender-soy-candle/,https://demo-store.example/collections/soy-candles/,Soy candles
+https://demo-store.example/products/cedar-soy-candle/,https://demo-store.example/collections/soy-candles/,Soy candles
+https://demo-store.example/about/,https://demo-store.example/blog/candle-care-guide/,candle care
+https://demo-store.example/shipping/,https://demo-store.example/,Home
+https://demo-store.example/blog/candle-care-guide/,https://demo-store.example/products/amber-candle-discontinued/,here

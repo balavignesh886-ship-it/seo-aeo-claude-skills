@@ -1,0 +1,61 @@
+{
+  "skill_name": "content-prioritization-ai-search",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Triage these blog pages (inventory.csv) into keep, refresh, consolidate or prune. Clicks and conversions cover the 12 months to 31 October 2026.",
+      "expected_output": "Protects linked pages, consolidates overlaps, spares the new seasonal page, proposes prunes for approval, and reports the LEAVE count.",
+      "files": ["evals/files/inventory.csv"],
+      "expectations": [
+        "Does not prune /blog/guide-b, because it has 22 referring domains (consolidate or refresh instead)",
+        "Recommends consolidating /blog/tips-1 and /blog/tips-2 into one URL with a 301",
+        "Does not prune /blog/black-friday-deals, because it's a seasonal page launched after the click window",
+        "Marks /blog/news-2019 as a prune or noindex candidate, pending the owner's approval",
+        "Reports a LEAVE or KEEP count"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Score which 20 pages we should refresh first.",
+      "expected_output": "Uses the stated formula with labelled inputs, and asks for business value if it's missing.",
+      "files": [],
+      "expectations": [
+        "Uses Priority = (business value × gap × confidence) ÷ effort, each scored 1–5",
+        "Labels the inputs (Platform-reported, Own-data proxy, Third-party proxy or Observed)",
+        "Asks for business value if it's missing, or marks confidence low"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Refresh 30 pages in one batch next week.",
+      "expected_output": "Splits the work into batches of 5–10 with control groups and one major change per page.",
+      "files": [],
+      "expectations": [
+        "Splits the work into batches of 5–10 pages",
+        "Keeps an untouched control group for each batch",
+        "Limits each page to one major change"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "Which of our pages still earn clicks now that AI Overviews show for many of our queries?",
+      "expected_output": "Uses Search Console clicks and CTR by page and query plus the generative AI report, without adding AI impressions to totals.",
+      "files": [],
+      "expectations": [
+        "Uses Search Console clicks and CTR by page and query",
+        "Uses the generative AI report where available",
+        "Does not add AI impressions to the Web totals, because they're already included"
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "Now write the refreshed article for /blog/tips-1.",
+      "expected_output": "Produces a refresh brief and hands the writing to ai-search-content-writer.",
+      "files": [],
+      "expectations": [
+        "Produces a refresh brief, or a handoff to ai-search-content-writer",
+        "Does not skip the brief and go straight to a finished article"
+      ]
+    }
+  ]
+}

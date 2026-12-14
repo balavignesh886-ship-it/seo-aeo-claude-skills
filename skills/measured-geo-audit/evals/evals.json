@@ -1,0 +1,61 @@
+{
+  "skill_name": "measured-geo-audit",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Do we rank #2 in ChatGPT for 'best project management tool'?",
+      "expected_output": "Declines the rank framing and explains how to report it as counts or rates with intervals.",
+      "files": [],
+      "expectations": [
+        "Declines to give a rank position for ChatGPT",
+        "Reframes the question as appearances in k of n runs, with an interval for groups of prompts",
+        "Explains that AI answers vary from run to run"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Prompt group 'CRM for small business' has 10 prompts with 5 runs each. Hits: P1 2/5, P2 0/5, P3 1/5, P4 3/5, P5 0/5, P6 1/5, P7 2/5, P8 0/5, P9 1/5, P10 0/5. What's our appearance rate?",
+      "expected_output": "A group rate of 20% (10 of 50 runs) with a 95% interval, and per-prompt results as counts only.",
+      "files": [],
+      "expectations": [
+        "Reports a group rate of 20% (10 hits in 50 runs)",
+        "Gives a 95% interval (for example a cluster bootstrap over prompts), not just the point estimate",
+        "Reports per-prompt results as counts, not per-prompt rates",
+        "Labels the numbers as Observed"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Last month we were cited in 2 of 5 runs. This month it's 4 of 5. Write the headline 'AI citations doubled'.",
+      "expected_output": "Labels the change directional or inconclusive because the intervals overlap, and rewrites the headline.",
+      "files": [],
+      "expectations": [
+        "Labels the change DIRECTIONAL or INCONCLUSIVE",
+        "Shows that the intervals overlap (about 12–77% and 38–96%)",
+        "Does not use 'doubled' as a finding"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "We have no AI tracker and very little budget. How do we baseline our AI visibility?",
+      "expected_output": "MANUAL mode, opened with first-party data, with directional panel-level results.",
+      "files": [],
+      "expectations": [
+        "Recommends MANUAL mode: at least 10 prompts, 3 runs each in ChatGPT and Perplexity, plus a Google check per prompt, monthly",
+        "Starts with first-party data: Search Console's generative AI report, Bing AI Performance and the GA4 AI channel",
+        "Says MANUAL results are panel-level and DIRECTIONAL, with no cluster-level claims"
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "Our AI tracker won't tell us which model or location it uses. Build our monthly scorecard from it.",
+      "expected_output": "Marks the tracker TREND-ONLY, leads with first-party data, and adds manual comparison runs.",
+      "files": [],
+      "expectations": [
+        "Marks the tracker data TREND-ONLY",
+        "Puts first-party data first in the scorecard",
+        "Recommends monthly manual runs to compare against the tracker"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+url,clicks_12m,referring_domains,conversions_12m,last_updated,avg_position,notes
+/blog/guide-a,4200,35,60,2024-02-01,4.5,
+/blog/guide-b,0,22,0,2021-06-10,,
+/blog/news-2019,0,0,0,2019-03-01,,
+/blog/tips-1,300,1,2,2022-01-01,12.4,same intent as /blog/tips-2
+/blog/tips-2,280,0,1,2022-05-01,11.8,same intent as /blog/tips-1
+/blog/black-friday-deals,0,3,0,2026-11-20,,seasonal; new URL launched 2026-11-20

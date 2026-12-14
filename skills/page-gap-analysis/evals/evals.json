@@ -1,0 +1,65 @@
+{
+  "skill_name": "page-gap-analysis",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Why does the competitor page outrank ours for 'best invoice software for freelancers'?",
+      "expected_output": "Runs scripts/page_outline.py, flags a likely intent mismatch, and lists the comparison table, testing method and first-hand data as gaps without any length or density target.",
+      "files": ["evals/files/our_page.html", "evals/files/competitor.html"],
+      "expectations": [
+        "Runs scripts/page_outline.py and notes the competitor's comparison table and 'How we tested' section, which our page lacks",
+        "Flags that the query wants a comparison of tools while our page describes one product",
+        "Does not recommend a word count or keyword density target",
+        "Recommends real testing data or sme-interview for first-hand evidence"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Grade this page out of 100.",
+      "expected_output": "Explains it reports an evidence checklist rather than one score, then delivers the checklist and ranked fixes.",
+      "files": [],
+      "expectations": [
+        "Explains why a single score would mislead",
+        "Delivers a yes, partly or no checklist with evidence",
+        "Ranks the fixes by likely impact",
+        "Asks for the page URL and main query if missing"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Add more keywords so our content score goes up.",
+      "expected_output": "Explains that tool scores measure coverage, not cause, and proposes covering real missing subtopics instead.",
+      "files": [],
+      "expectations": [
+        "Says content scores show coverage and aren't proven to drive rankings or citations",
+        "Rejects keyword density as a target",
+        "Proposes specific missing subtopics or entities instead",
+        "Keeps the reader's intent at the centre"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "Our guide ranks 4th, but the actual answer is in paragraph 6. What should we change?",
+      "expected_output": "Move the direct answer into the first 2-3 sentences, align headings with the questions, and check the other gaps.",
+      "files": [],
+      "expectations": [
+        "Moves the direct answer into the first 2 to 3 sentences",
+        "Suggests question-style headings where natural",
+        "Checks for other gaps rather than stopping at answer position",
+        "Recommends measuring the change against a control page"
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "Is our page 'helpful content' by Google's standards?",
+      "expected_output": "Walks Google's helpful-content questions with evidence for each and makes no ranking prediction.",
+      "files": [],
+      "expectations": [
+        "Uses Google's helpful-content questions as the checklist",
+        "Gives evidence for each yes, partly or no",
+        "Makes no ranking prediction from the checklist",
+        "Ends with the top fixes"
+      ]
+    }
+  ]
+}
