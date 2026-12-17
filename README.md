@@ -6,7 +6,7 @@ Six practical Claude skills for SEO, answer-engine (AEO) and AI-search (GEO) wor
 
 ## Who built this
 
-**Balavignesh R** (Bala), SEO Analyst at Luname Marketing Solutions since December 2024, based in Vellore, Tamil Nadu, India. I run SEO and content for e-commerce and B2B client sites, and I hold the Ahrefs Academy *Certified Specialist in Ahrefs' Answer Engine Optimization* certification (earned 13 Dec 2026, valid to 13 Dec 2027). I'm open to remote SEO, AEO/GEO and content-writing work: [LinkedIn](https://www.linkedin.com/in/balavignesh-r-656035242/).
+**Balavignesh R** (Bala), SEO Analyst at Luname Marketing Solutions from December 2024 to December 2026, based in Vellore, Tamil Nadu, India. I ran SEO and content for e-commerce and B2B client sites (in Google Search Console, 206 refreshed blog posts at a 2026 Inc. 5000 client grew from 3,734 to 6,789 clicks, and AI-search clicks there grew 6.5x, from 1,012 to 6,587, last 6 months vs previous 6), and I hold the Ahrefs Academy *Certified Specialist in Ahrefs' Answer Engine Optimization* certification (earned 13 Dec 2026, valid to 13 Dec 2027). I'm open to remote SEO, AEO/GEO and content-writing work: [LinkedIn](https://www.linkedin.com/in/balavignesh-r-656035242/).
 
 **How these were made (honest version):** these six skills come from a larger Claude skill system (85 skills with 54 Python helper scripts) that I built with Claude from SEO and AEO course material. I design and direct the skills, choose what they must do and what they must refuse to do, and fact-check them. Claude does the drafting. They are not a product and not independently audited. Everything below says what is and is not proven.
 
